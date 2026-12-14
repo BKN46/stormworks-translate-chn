@@ -2722,6 +2722,7 @@ id	description	en	local
 		PHOTOSENSITIVITY WARNING	光敏性警告
 		A small percentage of individuals may experience seizures when exposed, to certain visual images, including light patterns or flashing lights, even with no history of epilepsy or seizures.	极少数人在接触某些视觉图像(包括光影图案或闪烁画面)时,即使没有癫痫病史或曾发生过癫痫发作,也可能出现癫痫发作
 		IMMEDIATELY stop playing and consult a doctor if you experience any symptoms.	若出现任何症状,请立即停止游玩并咨询医生
+		Export Model	导出模型
 def_01_block_name		Block	方块
 def_01_block_desc		The block is a quarter-metre in size. Components can be attached to all 6 faces.	这个方块边长25cm,可以连接收到所有6个面
 def_01_block_s_desc		Basic cube-shaped building block.	基本立方形建筑块
